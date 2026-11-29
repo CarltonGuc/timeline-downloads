@@ -2,6 +2,22 @@
   "product": "SFX 7",
   "releases": [
     {
+      "version": "7.1.2",
+      "build": 17,
+      "date": "2026-11-29",
+      "summary": "Build 17. Serial cues send text out an RS232 port, as SFX 6's did, and new keys set matrix cross points: Page Up/Down, Home and End.",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Serial cues: a new Serial effect sends text out an RS232 (serial) port, as SFX 6's did (send only). Add a Serial output on the Patch page, choose its port and set its baud rate, data bits, parity, stop bits, handshake and line ending, and send a test from there. In the cue, type the text; \\r is a carriage return, \\n a line feed, \\xHH any byte (\\x02) and \\\\ a backslash."
+        },
+        {
+          "type": "improved",
+          "text": "Matrix cross points: while you're editing one or more cross points, Page Up and Page Down step them by the Step extra large amount, Home sets them to the new Home level (Preferences > Levels, 0 dB to start) and End turns them off. On a Mac keyboard: Fn+Up, Fn+Down, Fn+Left and Fn+Right."
+        }
+      ]
+    },
+    {
       "version": "7.1.1",
       "build": 16,
       "date": "2026-11-26",
