@@ -2,6 +2,18 @@
   "product": "SFX 7",
   "releases": [
     {
+      "version": "7.1.4",
+      "build": 19,
+      "date": "2026-11-29",
+      "summary": "Build 19. In the Active Matrix, a track's title and its new arrow select only its cross points, not its Level.",
+      "changes": [
+        {
+          "type": "fixed",
+          "text": "Active Matrix: clicking a track's title selects only its cross points, no longer its Level. A new arrow (▶) between the Level column and the first cross point does the same. Ctrl+click (⌘+click on a Mac) selects every cross point in the row, on or off."
+        }
+      ]
+    },
+    {
       "version": "7.1.3",
       "build": 18,
       "date": "2026-11-29",
