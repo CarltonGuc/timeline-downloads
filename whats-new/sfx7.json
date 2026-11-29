@@ -2,6 +2,22 @@
   "product": "SFX 7",
   "releases": [
     {
+      "version": "7.1.3",
+      "build": 18,
+      "date": "2026-11-29",
+      "summary": "Build 18. Matrix cross points are selected with a click and edited with the wheel, the keys or a double-click, and the Active Matrix's select-all arrow selects only cross points.",
+      "changes": [
+        {
+          "type": "improved",
+          "text": "Matrix cross points are easier to edit, in cue matrices, the Fade matrix, the Patch page and the Active Matrix. A click selects a cross point without opening a text box; then roll the mouse wheel, use Page Up/Down, Home or End, press Delete to turn it off, use the arrow keys or Tab to move to the next one, or just type a level. Double-click, Enter or F2 to edit its text. Space still fires GO while cross points are selected."
+        },
+        {
+          "type": "improved",
+          "text": "Active Matrix: the select-all arrow now sits above the cross points and selects only them, not the Level column."
+        }
+      ]
+    },
+    {
       "version": "7.1.2",
       "build": 17,
       "date": "2026-11-29",
