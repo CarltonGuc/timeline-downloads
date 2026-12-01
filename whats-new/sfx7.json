@@ -2,6 +2,22 @@
   "product": "SFX 7",
   "releases": [
     {
+      "version": "7.1.5",
+      "build": 20,
+      "date": "2026-11-30",
+      "summary": "Build 20. SFX 7 for Windows is now digitally signed, and Patch page cross points keep working with the wheel and keys.",
+      "changes": [
+        {
+          "type": "improved",
+          "text": "Windows: the SFX 7 installer and the program are now digitally signed by Inline Technology Services, verified by Microsoft. Windows shows the publisher (INLNE TECHNOLOGY SERVICES LLC) instead of \"Unknown publisher\" when you install."
+        },
+        {
+          "type": "fixed",
+          "text": "Patch page: a selected cross point stays selected after you roll the mouse wheel or press Page Up/Down, Home or End, so you can keep adjusting it without clicking it again."
+        }
+      ]
+    },
+    {
       "version": "7.1.4",
       "build": 19,
       "date": "2026-11-29",
