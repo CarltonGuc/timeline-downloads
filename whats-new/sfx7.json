@@ -2,6 +2,34 @@
   "product": "SFX 7",
   "releases": [
     {
+      "version": "7.1.6",
+      "build": 21,
+      "date": "2026-12-08",
+      "summary": "Build 21. Merge audio files into one multitrack effect from the Audio effect's file picker, with a check before merging; on a Mac, dropping files with ⌘, Control or ⌥ held merges them.",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Merge audio files from the Audio effect: pick two or more audio files and choose \"Merge into one multitrack effect\" (their channels in name order) or \"One effect per file\"."
+        },
+        {
+          "type": "improved",
+          "text": "Before audio files are merged, SFX checks that they share a sample rate and have no more than 24 channels between them, and says why if they don't, offering to add them as one effect each instead."
+        },
+        {
+          "type": "fixed",
+          "text": "Mac: dropping audio files from the Finder with ⌘, Control or ⌥ (Option) held now merges them into one multitrack effect, as Ctrl does on Windows. ⌥ is easiest: pressing ⌘ in the Finder can change which files are selected."
+        },
+        {
+          "type": "improved",
+          "text": "The mouse wheel changes a level or time only while the pointer is over it, so scrolling the page never changes a value by accident."
+        },
+        {
+          "type": "fixed",
+          "text": "Patch page Returns keep their selection while you change them with the wheel or the keys."
+        }
+      ]
+    },
+    {
       "version": "7.1.5",
       "build": 20,
       "date": "2026-11-30",
