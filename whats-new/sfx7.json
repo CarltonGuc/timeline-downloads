@@ -2,6 +2,38 @@
   "product": "SFX 7",
   "releases": [
     {
+      "version": "7.1.7",
+      "build": 22,
+      "date": "2026-12-09",
+      "summary": "Build 22. SFX goes back to your sound card when it's plugged in again, and plays on silently in time while it's gone; scrubbed Waits and Fades show where they are; a new Wait starts at 5 seconds.",
+      "changes": [
+        {
+          "type": "new",
+          "text": "When the sound card picked on the Patch page is unplugged (headphones, a USB interface) or stops, SFX goes back to it as soon as it's plugged in again, fading the sound back in where the cues are."
+        },
+        {
+          "type": "new",
+          "text": "While the sound card is gone, cues play on in time with no sound: audio, Waits, Fades, Autofollows and video keep their places. The sound never jumps to the computer's speakers. Preferences, \"If the sound card goes\", can play through the default output instead."
+        },
+        {
+          "type": "new",
+          "text": "A warning in the title bar, the status bar and the Patch page says when the sound card is disconnected, and when it's back."
+        },
+        {
+          "type": "improved",
+          "text": "With no sound card picked, SFX follows the computer's default output as it changes (headphones plugged back in become the output again)."
+        },
+        {
+          "type": "fixed",
+          "text": "Moving the play cursor on the transport: a Wait's and a Fade's progress now shows where they are, instead of starting over at 0."
+        },
+        {
+          "type": "fixed",
+          "text": "A new Wait's time (Preferences) starts at 5 seconds, and a time of 0 is kept: the new Wait fires the row below together with the row above."
+        }
+      ]
+    },
+    {
       "version": "7.1.6",
       "build": 21,
       "date": "2026-12-08",
