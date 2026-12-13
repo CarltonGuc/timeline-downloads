@@ -2,6 +2,18 @@
   "product": "SFX 7",
   "releases": [
     {
+      "version": "7.1.8",
+      "build": 23,
+      "date": "2026-12-13",
+      "summary": "Build 23. Import Show Package works: choose the package, click Next, then choose where to save the show.",
+      "changes": [
+        {
+          "type": "fixed",
+          "text": "File > Import Show Package works: after you choose the package and click Next, SFX asks where to save the show, then imports and opens it. (Before, Next and Cancel did nothing after choosing the package.)"
+        }
+      ]
+    },
+    {
       "version": "7.1.7",
       "build": 22,
       "date": "2026-12-09",
