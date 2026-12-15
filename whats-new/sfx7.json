@@ -2,6 +2,30 @@
   "product": "SFX 7",
   "releases": [
     {
+      "version": "7.1.10",
+      "build": 25,
+      "date": "2026-12-15",
+      "summary": "Build 25. New ATEM effect for Blackmagic ATEM video switchers, new TCP/UDP effect for any device on the network, and the Patch page in panels.",
+      "changes": [
+        {
+          "type": "new",
+          "text": "ATEM effect: controls a Blackmagic ATEM video switcher over the network. Cut or Auto to an input, put an input on Program or Preview, Fade to black and Fade up (one way only, so a cue run twice doesn't undo itself), run a macro, set an aux output. Add the switcher on the Patch page by its IP address; the Inspector lists its own input, aux and macro names. Needs Blackmagic's free ATEM Switchers software, matching the switcher's firmware."
+        },
+        {
+          "type": "new",
+          "text": "TCP/UDP effect: sends text to any device on the network (projectors, video servers, show controllers), with the same codes as Serial cues (\\r, \\n, \\xHH) and a line ending. Set the protocol, host and port on the Patch page; over TCP the connection is kept open (and opened again when the device closes it), and the device's last reply shows there. \"Send test\" checks it."
+        },
+        {
+          "type": "new",
+          "text": "ATEM and TCP cues are marked broken while their device isn't connected, and are never sent late."
+        },
+        {
+          "type": "improved",
+          "text": "The Patch page is laid out in panels: Sound (sound card, busses, groups), Projectors, MIDI/OSC/Serial/ATEM/TCP/UDP, Plugins and Group Effects."
+        }
+      ]
+    },
+    {
       "version": "7.1.8",
       "build": 23,
       "date": "2026-12-13",
