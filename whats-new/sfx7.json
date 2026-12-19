@@ -2,6 +2,22 @@
   "product": "SFX 7",
   "releases": [
     {
+      "version": "7.1.11",
+      "build": 26,
+      "date": "2026-12-19",
+      "summary": "Build 26. On the Mac, a projector on a second display opens on that display only, and SFX keeps the keyboard.",
+      "changes": [
+        {
+          "type": "fixed",
+          "text": "Mac: a projector opened on a second display now opens on that display only. Before, both screens could swipe sideways and go black, and SFX stopped answering the keyboard (Esc, Space, GO) until Cmd-Tab."
+        },
+        {
+          "type": "fixed",
+          "text": "Mac: SFX keeps the keyboard while a projector window opens, so GO and the other keys keep working."
+        }
+      ]
+    },
+    {
       "version": "7.1.10",
       "build": 25,
       "date": "2026-12-15",
