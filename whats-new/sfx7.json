@@ -2,6 +2,42 @@
   "product": "SFX 7",
   "releases": [
     {
+      "version": "7.1.12",
+      "build": 27,
+      "date": "2026-12-21",
+      "summary": "Build 27. New Redundancy: two computers run the same show, and the Backup takes over in under a second if the Main fails.",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Redundancy (Main and Backup): two computers run the same show. If the Main fails (silent on the network, or its sound card or a projector stops), the Backup takes over in under a second, automatically or after asking the operator. Off unless you turn it on; set it up on the Network page of each computer."
+        },
+        {
+          "type": "new",
+          "text": "Each computer needs its own SFX 7 license: a Main and a Backup activated with the same license key won't pair."
+        },
+        {
+          "type": "new",
+          "text": "Failover cues: each computer has a failover cue list, run as it becomes Main, to switch the venue's gear to it (ATEM, TCP/UDP, OSC or MIDI cues). Made from the Cue list menu; they never run from GO."
+        },
+        {
+          "type": "new",
+          "text": "The Backup stays in step: it copies the Main's show and media as you edit, follows every GO, stop and playhead move, and corrects drift in running sound and video. It ignores its own triggers while it follows, so a message sent to both computers fires once."
+        },
+        {
+          "type": "new",
+          "text": "A status strip across the Show page (\"MAIN · Backup OK\"), a readiness list of anything that would stop a clean take-over, Test failover and Swap roles, and an optional third computer as Observer so a broken cable isn't mistaken for a failed Main."
+        },
+        {
+          "type": "new",
+          "text": "Pilot tone: an optional steady tone on a spare output while the computer is healthy, for audio auto-switchers. Also works on one computer with redundancy off."
+        },
+        {
+          "type": "improved",
+          "text": "Computers and tablets joined to a show move to the Backup by themselves if the Main stops answering."
+        }
+      ]
+    },
+    {
       "version": "7.1.11",
       "build": 26,
       "date": "2026-12-19",
