@@ -2,6 +2,50 @@
   "product": "SFX 7",
   "releases": [
     {
+      "version": "7.1.14",
+      "build": 29,
+      "date": "2026-12-23",
+      "summary": "Build 29. Panic can stop only one department's cues, with PANIC ALL (Shift+Esc) to stop everything, and departments are now chosen from a list.",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Panic by department: in Preferences, set \"Panic stops\" to \"The person's department\", and PANIC reads, for example, PANIC SOUND and stops only that department's cues and those with no department. The stage manager's Panic stops every department. Off until you turn it on."
+        },
+        {
+          "type": "new",
+          "text": "PANIC ALL, a second button and Shift+Esc on the keyboard: stops everything, including protected cues and timecode clocks, even with a dialog open."
+        },
+        {
+          "type": "new",
+          "text": "Don't stop on Panic, in a cue's Properties, keeps a cue such as house music playing through a Panic. Panic All and a Stop still stop it."
+        },
+        {
+          "type": "new",
+          "text": "People and roles: the Network page lists everyone connected, and anyone can set each person's department and role (Designer or Stage manager)."
+        },
+        {
+          "type": "new",
+          "text": "A strip on the Show page says who panicked, what stopped and what is still playing. It goes after 10 seconds, or when someone runs a cue."
+        },
+        {
+          "type": "new",
+          "text": "Remote triggers and OSC can panic one department, or everything."
+        },
+        {
+          "type": "improved",
+          "text": "Departments are a list to choose from: Sound, Video, Lights, Control, Other1, Other2, Other3 or blank. New cues are filed by what they are (audio in Sound, video in Video, MIDI and OSC in Control), so one person can build every department's cues."
+        },
+        {
+          "type": "fixed",
+          "text": "Redundancy: a fault in how the Backup compares its cues with the Main's, which could have stopped the Backup's engine. Update both computers."
+        },
+        {
+          "type": "fixed",
+          "text": "Long list names and status messages no longer run over other text."
+        }
+      ]
+    },
+    {
       "version": "7.1.13",
       "build": 28,
       "date": "2026-12-22",
