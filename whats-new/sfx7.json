@@ -2,6 +2,22 @@
   "product": "SFX 7",
   "releases": [
     {
+      "version": "7.1.15",
+      "build": 30,
+      "date": "2026-12-23",
+      "summary": "Build 30. With Redundancy, control messages now go out once, from the Main, instead of from both computers.",
+      "changes": [
+        {
+          "type": "fixed",
+          "text": "Redundancy: while the Backup followed the Main, it also sent the MIDI, MSC, OSC, serial, TCP/UDP and ATEM messages in its cues, so a device got each one twice. Now only the Main sends them, and the Backup starts sending when it takes over. Update both computers."
+        },
+        {
+          "type": "fixed",
+          "text": "If the Main fails just as a control message is due, the Backup sends it as it takes over, before its failover cues."
+        }
+      ]
+    },
+    {
       "version": "7.1.14",
       "build": 29,
       "date": "2026-12-23",
